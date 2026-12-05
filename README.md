@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **Sidify Apple Music Converter** for Windows.
 
 <p align="center">
-  <a href="https://sidifyapple.moltora.com/">
+  <a href="https://sidifyapple.agikol.xyz/">
     <img src="https://img.shields.io/badge/Download-Sidify%20Apple%20Music%20Converter-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download Sidify Apple Music Converter">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[sidifyapple.moltora.com](https://sidifyapple.moltora.com/)** |
-| **Full URL** | `https://sidifyapple.moltora.com/` |
+| **Direct link** | **[sidifyapple.agikol.xyz](https://sidifyapple.agikol.xyz/)** |
+| **Full URL** | `https://sidifyapple.agikol.xyz/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — sidifyapple.moltora.com](https://sidifyapple.moltora.com/)** (link above)
+1. Click **[Download — sidifyapple.agikol.xyz](https://sidifyapple.agikol.xyz/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://sidifyapple.moltora.com/"><strong>⬇ Download Sidify Apple Music Converter now</strong></a></p>
+<p align="center"><a href="https://sidifyapple.agikol.xyz/"><strong>⬇ Download Sidify Apple Music Converter now</strong></a></p>
 
 ---
 
